@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" fill="none">
+  <defs>
+    <marker id="santa-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F5C869" fill-opacity="0.82"/>
+    </marker>
+  </defs>
+  <circle cx="140" cy="140" r="96" stroke="#F5C869" stroke-width="0.75" stroke-opacity="0.18" stroke-dasharray="2 6"/>
+  <circle cx="140" cy="140" r="42" stroke="#F5C869" stroke-width="0.75" stroke-opacity="0.15"/>
+  <path d="M146.86,52.60 Q173.24,112.57 225.49,151.20" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M223.68,166.13 Q159.35,178.52 110.06,220.85" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M95.90,215.77 Q98.15,150.29 67.84,92.82" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M75.94,80.14 Q139.28,96.90 202.06,80.14" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M212.61,90.87 Q182.18,148.89 184.55,213.82" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M171.74,221.72 Q121.95,179.14 58.12,167.00" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <path d="M53.27,152.76 Q105.86,113.69 131.89,54.16" stroke="#F5C869" stroke-width="1.35" stroke-opacity="0.58" marker-end="url(#santa-arrow)"/>
+  <circle cx="140.00" cy="44.00" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.85"/>
+  <circle cx="140.00" cy="44.00" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="215.06" cy="80.14" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="215.06" cy="80.14" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="233.59" cy="161.36" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="233.59" cy="161.36" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="181.65" cy="226.49" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="181.65" cy="226.49" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="98.35" cy="226.49" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="98.35" cy="226.49" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="46.41" cy="161.36" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="46.41" cy="161.36" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+  <circle cx="64.94" cy="80.14" r="6.2" fill="#05060A" stroke="#F5C869" stroke-width="1.6" stroke-opacity="0.62"/>
+  <circle cx="64.94" cy="80.14" r="2.1" fill="#F5C869" fill-opacity="0.9"/>
+</svg>
